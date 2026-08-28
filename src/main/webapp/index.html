@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #e5e5e5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 350px;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(45deg, #1e90ff, #007bff);
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: linear-gradient(45deg, #007bff, #0056b3);
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Student Management</h1>
+
+        <a href="Registration.html"><button class="btn">Student Registration</button></a>
+        <a href="Update.html"><button class="btn">Update Student by ID</button></a>
+        <a href="DeleteStudent.html"><button class="btn">Delete Student by ID</button></a>
+        <a href="ViewStudent.html"> <button class="btn">View Student by ID</button></a>
+        <form action="">
+           <input type="submit" class="btn" value="Display All Students">
+        </form>
+    </div>
+
+</body>
+</html>

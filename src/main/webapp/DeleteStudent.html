@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delete Student</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            width: 380px;
+            border-radius: 10px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 12px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        input:focus {
+            border-color: #dc3545;
+            box-shadow: 0 0 5px rgba(220,53,69,0.3);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 18px;
+            background: #dc3545;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #a71d2a;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Delete Student</h1>
+
+    <form action="DeleteStudentServlet" method="post">
+
+        <label for="sid">Student ID</label>
+        <input type="text" id="sid" name="sid" placeholder="Enter Student ID" required>
+
+        <button type="submit">Delete Student</button>
+
+    </form>
+</div>
+
+</body>
+</html>
